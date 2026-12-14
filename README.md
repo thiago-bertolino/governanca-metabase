@@ -26,8 +26,6 @@ Três DAGs mensais, que rodam todo dia 1 à meia-noite:
 | `arquivar_dashboards_inativos_metabase` | Arquiva dashboards e move para a collection de arquivados | Sem visualização nos últimos 3 meses, até 1 card ou "teste" no nome |
 | `desativar_usuarios_inativos_metabase` | Desativa usuários e tira o acesso de administrador dos inativos | Sem login nos últimos 3 meses |
 
-Nada criado nos últimos 3 meses é arquivado ou desativado, para a rotina não pegar algo que acabou de ser feito.
-
 ## Como funciona
 
 ### Questions
